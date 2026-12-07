@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "certificate_id": "cert-c5638e43db9c",
+  "issued_at_utc": "2026-12-07T17:56:38Z",
+  "topic_id": "IL23-IL23R-IBD-PSORIASIS",
+  "project": "frontier-immuno-autoimmune",
+  "workspace": "2026-12-07-immuno-il23-il23r-ibd",
+  "pdf_filename": "IL23_IL23R_Translational_Atlas_Preprint.pdf",
+  "pdf_sha256": "1fe6c85b91f845fff5c6d19cdc30c7647aac354686e12cc8b10942cb24373a29",
+  "pdf_bytes": 3129700,
+  "preproof_lint_passed": true,
+  "rigor_score": 92,
+  "rigor_grade": "A+",
+  "proof_board": {
+    "proof1_forensics": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "proof2_visual_pdf": "antigravity/gemini-4-neon:xhigh",
+    "proof3_reviewer2_pi": "antigravity/gemini-4-neon:xhigh",
+    "final_signoff": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "independent_families": [
+      "antigravity",
+      "claudeagent"
+    ]
+  },
+  "certified": true,
+  "lint_excerpt": "{\n  \"passed\": true,\n  \"workspace\": \"2026-12-07-immuno-il23-il23r-ibd\",\n  \"critical_count\": 0,\n  \"warning_count\": 0,\n  \"checks_passed\": [\n    \"py_compile (9 scripts)\",\n    \"no_hardcoded_local_paths\",\n    \"no_leaked_secrets\",\n    \"gitignore_h"
+}

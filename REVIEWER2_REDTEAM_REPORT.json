@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "workspace": "2026-12-07-immuno-il23-il23r-ibd",
+  "manuscript": "IL23_IL23R_Translational_Atlas_Preprint.md",
+  "modalities": [
+    "FAERS",
+    "RCSB_SASA",
+    "RDKIT_CHEM"
+  ],
+  "readiness_pct": 100.0,
+  "total_checks": 7,
+  "gaps_count": 0,
+  "gaps": [],
+  "checks": [
+    {
+      "modality": "FAERS",
+      "id": "faers_weber_notoriety",
+      "title": "Weber Effect & Notoriety / Stimulated Reporting Bias",
+      "addressed": true,
+      "remediation": ""
+    },
+    {
+      "modality": "FAERS",
+      "id": "faers_deduplication",
+      "title": "Case / Patient Deduplication & Follow-Up Inflation",
+      "addressed": true,
+      "remediation": ""
+    },
+    {
+      "modality": "FAERS",
+      "id": "faers_indication_confounding",
+      "title": "Confounding by Indication & Active Comparator Stratification",
+      "addressed": true,
+      "remediation": ""
+    },
+    {
+      "modality": "FAERS",
+      "id": "faers_noncausal",
+      "title": "Strict Non-Causal Epistemology (No Incidence / Risk Claims)",
+      "addressed": true,
+      "remediation": ""
+    },
+    {
+      "modality": "RCSB_SASA",
+      "id": "sasa_biological_assembly",
+      "title": "Biological Assembly vs Asymmetric Unit & Multimer Ablation",
+      "addressed": true,
+      "remediation": ""
+    },
+    {
+      "modality": "RCSB_SASA",
+      "id": "sasa_resolution_bfactor",
+      "title": "Coordinate Resolution, Missing Loops & B-Factor Uncertainty",
+      "addressed": true,
+      "remediation": ""
+    },
+    {
+      "modality": "RDKIT_CHEM",
+      "id": "chem_bro5_pains",
+      "title": "bRo5 / PROTAC Permeability & PAINS / Reactivity Filters",
+      "addressed": true,
+      "remediation": ""
+    }
+  ]
+}

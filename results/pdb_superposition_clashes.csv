@@ -1,0 +1,13 @@
+reference_pdb,mobile_pdb,antagonist_label,align_subunit,align_ca_n,align_ca_rmsd_A,canonical_site_compared,epitope_overlap_n,epitope_union_n,epitope_jaccard,site1_p19_p40_jaccard,clashes_lt2p5A_vs_IL23R,min_dist_A_vs_IL23R,clashes_lt2p5A_vs_IL12Rb1,min_dist_A_vs_IL12Rb1,clashes_lt2p5A_vs_p19,min_dist_A_vs_p19,clashes_lt2p5A_vs_p40,min_dist_A_vs_p40,closest_receptor_pair
+6WDQ,8UUI,Peptide 23-446,p19,124,1.623,site3_p19_il23r,5,44,0.1136,0.0213,119.0,0.28,0.0,27.38,37.0,0.16,0.0,8.02,D:ARG5.N <-> C:LYS68.O
+6WDQ,3D85,Anti-p19 Fab 7G10,p19,132,1.534,site3_p19_il23r,6,47,0.1277,0.0,3068.0,0.15,0.0,33.58,44.0,0.41,0.0,19.52,B:LEU143.CA <-> C:ASP216.CA
+6WDQ,5MJ3,Alphabody MA12,p19,146,1.683,site3_p19_il23r,12,48,0.25,0.0,1084.0,0.19,0.0,13.41,24.0,0.84,0.0,6.59,C:GLN8.NE2 <-> C:LEU64.N
+6WDQ,3HMX,Ustekinumab Fab,p40,294,1.934,site2_p40_il12rb1,10,35,0.2857,,0.0,18.91,843.0,0.26,0.0,31.75,58.0,0.41,H:ILE50.CG1 <-> D:SER82.CB
+6WDQ,9MFG,Oral IL-23R VHH,il23r,283,1.809,site3_il23r_p19,25,37,0.6757,,115.0,0.18,0.0,23.68,1549.0,0.34,429.0,0.3,G:TRP110.C <-> B:LEU104.CG
+6WDQ,8C7M,Anti-IL-12Rbeta1 Fab4,il12rb1,0,,site2_il12rb1_p40,0,40,0.0,,,,,,,,,,FnIII domain (aa 238-540) unresolved in 6WDQ; superposed onto complete 8OE4
+8OE4,8UUI,Peptide 23-446,p19,124,1.389,site3_p19_il23r,6,39,0.1538,0.0222,105.0,0.49,0.0,12.35,31.0,0.68,0.0,6.69,D:CYS6.N <-> C:GLY70.C
+8OE4,3D85,Anti-p19 Fab 7G10,p19,130,1.145,site3_p19_il23r,5,44,0.1136,0.0,3095.0,0.23,0.0,14.17,36.0,1.03,0.0,19.16,B:LYS208.O <-> C:TYR138.CA
+8OE4,5MJ3,Alphabody MA12,p19,144,1.697,site3_p19_il23r,12,44,0.2727,0.0179,1028.0,0.28,16.0,1.28,41.0,0.73,0.0,5.97,C:ILE99.CG1 <-> C:PHE66.CD1
+8OE4,3HMX,Ustekinumab Fab,p40,295,1.649,site2_p40_il12rb1,10,39,0.2564,,0.0,17.89,906.0,0.41,0.0,30.75,43.0,0.58,H:THR78.CG2 <-> D:ARG78.CZ
+8OE4,9MFG,Oral IL-23R VHH,il23r,283,1.973,site3_il23r_p19,24,33,0.7273,,118.0,0.22,0.0,14.47,1781.0,0.22,269.0,0.3,G:VAL116.CG1 <-> B:HIS70.CG
+8OE4,8C7M,Anti-IL-12Rbeta1 Fab4,il12rb1,272,2.15,site2_il12rb1_p40,0,40,0.0,,0.0,16.99,37.0,0.62,0.0,7.83,1276.0,0.2,L:GLN88.N <-> A:ARG301.NH1

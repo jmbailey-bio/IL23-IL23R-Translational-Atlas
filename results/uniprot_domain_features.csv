@@ -1,0 +1,51 @@
+gene_symbol,uniprot_id,protein_length_aa,feature_type,description,start_aa,end_aa
+IL23R,Q5VWK5,629,Signal,,1,23
+IL23R,Q5VWK5,629,Chain,Interleukin-23 receptor,24,629
+IL23R,Q5VWK5,629,Topological domain,Extracellular,24,355
+IL23R,Q5VWK5,629,Transmembrane,Helical,356,376
+IL23R,Q5VWK5,629,Topological domain,Cytoplasmic,377,629
+IL23R,Q5VWK5,629,Domain,Fibronectin type-III 1,127,217
+IL23R,Q5VWK5,629,Domain,Fibronectin type-III 2,219,318
+IL23R,Q5VWK5,629,Glycosylation,N-linked (GlcNAc...) asparagine; partial,29,29
+IL23R,Q5VWK5,629,Glycosylation,N-linked (GlcNAc...) asparagine,47,47
+IL23R,Q5VWK5,629,Glycosylation,N-linked (GlcNAc...) asparagine,81,81
+IL23R,Q5VWK5,629,Glycosylation,N-linked (GlcNAc...) asparagine,141,141
+IL23R,Q5VWK5,629,Glycosylation,N-linked (GlcNAc...) (high mannose) asparagine,180,180
+IL23R,Q5VWK5,629,Glycosylation,N-linked (GlcNAc...) asparagine,232,232
+IL23R,Q5VWK5,629,Glycosylation,N-linked (GlcNAc...) asparagine,262,262
+IL23R,Q5VWK5,629,Glycosylation,N-linked (GlcNAc...) asparagine; partial,273,273
+IL23A,Q9NPF7,189,Signal,,1,19
+IL23A,Q9NPF7,189,Chain,Interleukin-23 subunit alpha,20,189
+IL12B,P29460,328,Signal,,1,22
+IL12B,P29460,328,Chain,Interleukin-12 subunit beta,23,328
+IL12B,P29460,328,Domain,Ig-like C2-type,23,106
+IL12B,P29460,328,Domain,Fibronectin type-III,237,328
+IL12B,P29460,328,Glycosylation,N-linked (GlcNAc...) asparagine,135,135
+IL12B,P29460,328,Glycosylation,N-linked (GlcNAc...) asparagine,222,222
+IL12B,P29460,328,Glycosylation,C-linked (Man) tryptophan,319,319
+IL12RB1,P42701,662,Signal,,1,23
+IL12RB1,P42701,662,Chain,Interleukin-12 receptor subunit beta-1,24,662
+IL12RB1,P42701,662,Topological domain,Extracellular,24,545
+IL12RB1,P42701,662,Transmembrane,Helical,546,570
+IL12RB1,P42701,662,Topological domain,Cytoplasmic,571,662
+IL12RB1,P42701,662,Domain,Fibronectin type-III 1,46,136
+IL12RB1,P42701,662,Domain,Fibronectin type-III 2,142,234
+IL12RB1,P42701,662,Domain,Fibronectin type-III 3,237,337
+IL12RB1,P42701,662,Domain,Fibronectin type-III 4,338,444
+IL12RB1,P42701,662,Domain,Fibronectin type-III 5,448,542
+IL12RB1,P42701,662,Region,Disordered,626,648
+IL12RB1,P42701,662,Glycosylation,N-linked (GlcNAc...) asparagine,121,121
+IL12RB1,P42701,662,Glycosylation,N-linked (GlcNAc...) asparagine,329,329
+IL12RB1,P42701,662,Glycosylation,N-linked (GlcNAc...) asparagine,346,346
+IL12RB1,P42701,662,Glycosylation,N-linked (GlcNAc...) asparagine,352,352
+IL12RB1,P42701,662,Glycosylation,N-linked (GlcNAc...) asparagine,442,442
+IL12RB1,P42701,662,Glycosylation,N-linked (GlcNAc...) asparagine,456,456
+TYK2,P29597,1187,Chain,Non-receptor tyrosine-protein kinase TYK2,1,1187
+TYK2,P29597,1187,Domain,FERM,26,431
+TYK2,P29597,1187,Domain,SH2; atypical,450,529
+TYK2,P29597,1187,Domain,Protein kinase 1,589,875
+TYK2,P29597,1187,Domain,Protein kinase 2,897,1176
+TYK2,P29597,1187,Region,Disordered,335,366
+TYK2,P29597,1187,Region,Disordered,610,629
+STAT3,P40763,770,Chain,Signal transducer and activator of transcription 3,2,770
+STAT3,P40763,770,Domain,SH2,580,670

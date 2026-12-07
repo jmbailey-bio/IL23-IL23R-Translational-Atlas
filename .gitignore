@@ -1,0 +1,8 @@
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.pytest_cache/
+PI_Outreach_Email_Draft.md
+*.egg-info/

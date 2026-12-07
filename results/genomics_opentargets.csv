@@ -1,0 +1,73 @@
+gene_symbol,ensembl_id,disease_label,disease_id,disease_name,overall_score,genetic_association_score,genetic_literature_score,clinical_known_drug_score,literature_score,rna_expression_score,animal_model_score,affected_pathway_score
+IL23R,ENSG00000162594,Crohn's disease,MONDO_0005011,Crohn disease,0.5826,0.9461,0.0,0.0,0.2447,0.0,0.0,0.0
+IL23R,ENSG00000162594,Ulcerative colitis,MONDO_0005101,ulcerative colitis,0.5997,0.9411,0.0,0.0,0.8943,0.0318,0.0,0.0
+IL23R,ENSG00000162594,Psoriasis,MONDO_0005083,psoriasis,0.5797,0.9265,0.0,0.0,0.541,0.0,0.0,0.0
+IL23R,ENSG00000162594,Psoriatic arthritis,MONDO_0011849,psoriatic arthritis,0.3964,0.6254,0.0,0.0,0.5345,0.0,0.0,0.0
+IL23R,ENSG00000162594,Ankylosing spondylitis,MONDO_0005306,ankylosing spondylitis,0.5214,0.8488,0.0,0.0,0.1758,0.0,0.0,0.0
+IL23R,ENSG00000162594,Hidradenitis suppurativa,MONDO_0006559,hidradenitis suppurativa,0.0022,0.0,0.0,0.0,0.0182,0.0,0.0,0.0
+IL23R,ENSG00000162594,MSMD (mycobacterial susceptibility),Orphanet_748,Mendelian susceptibility to mycobacterial diseases,0.3746,0.0,0.6079,0.0,0.1635,0.0,0.0,0.0
+IL23R,ENSG00000162594,Tuberculosis,MONDO_0018076,tuberculosis,0.086,0.0,0.0,0.0,0.7077,0.0,0.0,0.0
+IL23A,ENSG00000110944,Crohn's disease,MONDO_0005011,Crohn disease,0.6097,0.0,0.0,0.9897,0.2454,0.0435,0.0,0.0
+IL23A,ENSG00000110944,Ulcerative colitis,MONDO_0005101,ulcerative colitis,0.6235,0.0,0.0,0.9826,0.765,0.2117,0.0,0.0
+IL23A,ENSG00000110944,Psoriasis,MONDO_0005083,psoriasis,0.6725,0.3765,0.0,0.9893,0.956,0.1179,0.0,0.0
+IL23A,ENSG00000110944,Psoriatic arthritis,MONDO_0011849,psoriatic arthritis,0.6176,0.0,0.0,0.9833,0.654,0.0,0.0,0.0
+IL23A,ENSG00000110944,Ankylosing spondylitis,MONDO_0005306,ankylosing spondylitis,0.3151,0.0,0.0,0.5081,0.2043,0.0,0.0,0.0
+IL23A,ENSG00000110944,Hidradenitis suppurativa,MONDO_0006559,hidradenitis suppurativa,0.1201,0.0,0.0,0.1743,0.4637,0.0,0.0,0.0
+IL23A,ENSG00000110944,MSMD (mycobacterial susceptibility),Orphanet_748,Mendelian susceptibility to mycobacterial diseases,0.0094,0.0,0.0,0.0,0.0773,0.0,0.0,0.0
+IL23A,ENSG00000110944,Tuberculosis,MONDO_0018076,tuberculosis,0.0318,0.0,0.0,0.0,0.2616,0.0,0.0,0.0
+IL12B,ENSG00000113302,Crohn's disease,MONDO_0005011,Crohn disease,0.744,0.9248,0.0,0.9897,0.135,0.0,0.0,0.0
+IL12B,ENSG00000113302,Ulcerative colitis,MONDO_0005101,ulcerative colitis,0.7424,0.8864,0.0,0.9826,0.7649,0.0,0.0,0.0
+IL12B,ENSG00000113302,Psoriasis,MONDO_0005083,psoriasis,0.7957,0.9711,0.6079,0.9893,0.5073,0.3513,0.0,0.0
+IL12B,ENSG00000113302,Psoriatic arthritis,MONDO_0011849,psoriatic arthritis,0.7427,0.9164,0.0,0.9833,0.4215,0.0,0.0,0.0
+IL12B,ENSG00000113302,Ankylosing spondylitis,MONDO_0005306,ankylosing spondylitis,0.3676,0.3487,0.0,0.5081,0.4263,0.0,0.0,0.0
+IL12B,ENSG00000113302,Hidradenitis suppurativa,MONDO_0006559,hidradenitis suppurativa,0.1069,0.0,0.0,0.1743,0.0304,0.0,0.0,0.0
+IL12B,ENSG00000113302,MSMD (mycobacterial susceptibility),Orphanet_748,Mendelian susceptibility to mycobacterial diseases,0.0084,0.0,0.0,0.0,0.0693,0.0,0.0,0.0
+IL12B,ENSG00000113302,Tuberculosis,MONDO_0018076,tuberculosis,0.0349,0.0,0.0,0.0,0.2871,0.0,0.0,0.0
+IL12RB1,ENSG00000096996,Crohn's disease,MONDO_0005011,Crohn disease,0.0131,0.0,0.0,0.0,0.0959,0.0463,0.0,0.0
+IL12RB1,ENSG00000096996,Ulcerative colitis,MONDO_0005101,ulcerative colitis,0.0304,0.0,0.0,0.0,0.2437,0.0262,0.0,0.0
+IL12RB1,ENSG00000096996,Psoriasis,MONDO_0005083,psoriasis,0.0153,0.0,0.0,0.0,0.1103,0.0625,0.0,0.0
+IL12RB1,ENSG00000096996,Psoriatic arthritis,MONDO_0011849,psoriatic arthritis,0.005,0.0,0.0,0.0,0.0409,0.0,0.0,0.0
+IL12RB1,ENSG00000096996,Ankylosing spondylitis,MONDO_0005306,ankylosing spondylitis,0.0018,0.0,0.0,0.0,0.0152,0.0,0.0,0.0
+IL12RB1,ENSG00000096996,Hidradenitis suppurativa,MONDO_0006559,hidradenitis suppurativa,0.0137,0.0,0.0,0.0,0.1125,0.0,0.0,0.0
+IL12RB1,ENSG00000096996,MSMD (mycobacterial susceptibility),Orphanet_748,Mendelian susceptibility to mycobacterial diseases,0.0239,0.0,0.0,0.0,0.1964,0.0,0.0,0.0
+IL12RB1,ENSG00000096996,Tuberculosis,MONDO_0018076,tuberculosis,0.0605,0.0,0.0,0.0,0.4975,0.0,0.0,0.0
+TYK2,ENSG00000105397,Crohn's disease,MONDO_0005011,Crohn disease,0.6906,0.8619,0.0,0.9171,0.152,0.0,0.0,0.0
+TYK2,ENSG00000105397,Ulcerative colitis,MONDO_0005101,ulcerative colitis,0.6241,0.2863,0.0,0.9493,0.26,0.0,0.0,0.0
+TYK2,ENSG00000105397,Psoriasis,MONDO_0005083,psoriasis,0.7397,0.9661,0.0,0.9399,0.7055,0.0,0.0,0.0
+TYK2,ENSG00000105397,Psoriatic arthritis,MONDO_0011849,psoriatic arthritis,0.6829,0.76,0.0,0.9269,0.2862,0.0,0.0,0.0
+TYK2,ENSG00000105397,Ankylosing spondylitis,MONDO_0005306,ankylosing spondylitis,0.5473,0.312,0.0,0.8208,0.0675,0.0,0.0,0.0
+TYK2,ENSG00000105397,Hidradenitis suppurativa,MONDO_0006559,hidradenitis suppurativa,0.3679,0.0,0.0,0.6016,0.0701,0.0,0.0,0.0
+TYK2,ENSG00000105397,MSMD (mycobacterial susceptibility),Orphanet_748,Mendelian susceptibility to mycobacterial diseases,0.0162,0.0,0.0,0.0,0.1332,0.0,0.0,0.0
+TYK2,ENSG00000105397,Tuberculosis,MONDO_0018076,tuberculosis,0.0222,0.0,0.0,0.0,0.1825,0.0,0.0,0.0
+JAK2,ENSG00000096968,Crohn's disease,MONDO_0005011,Crohn disease,0.6867,0.8163,0.0,0.9166,0.403,0.0,0.0,0.0
+JAK2,ENSG00000096968,Ulcerative colitis,MONDO_0005101,ulcerative colitis,0.7318,0.8458,0.0,0.9487,0.758,0.0447,0.0,0.0
+JAK2,ENSG00000096968,Psoriasis,MONDO_0005083,psoriasis,0.3633,0.4101,0.0,0.4871,0.359,0.0,0.0,0.0
+JAK2,ENSG00000096968,Psoriatic arthritis,MONDO_0011849,psoriatic arthritis,0.564,0.0,0.0,0.9239,0.0775,0.0,0.0,0.0
+JAK2,ENSG00000096968,Ankylosing spondylitis,MONDO_0005306,ankylosing spondylitis,0.5757,0.4955,0.0,0.8208,0.1007,0.0,0.0,0.0
+JAK2,ENSG00000096968,Hidradenitis suppurativa,MONDO_0006559,hidradenitis suppurativa,0.3648,0.0,0.0,0.5964,0.073,0.0,0.0,0.0
+JAK2,ENSG00000096968,MSMD (mycobacterial susceptibility),Orphanet_748,Mendelian susceptibility to mycobacterial diseases,0.0103,0.0,0.0,0.0,0.0851,0.0,0.0,0.0
+JAK2,ENSG00000096968,Tuberculosis,MONDO_0018076,tuberculosis,0.0197,0.0,0.0,0.0,0.1406,0.0841,0.0,0.0
+STAT3,ENSG00000168610,Crohn's disease,MONDO_0005011,Crohn disease,0.4657,0.5928,0.6079,0.0,0.4437,0.0,0.0,0.0
+STAT3,ENSG00000168610,Ulcerative colitis,MONDO_0005101,ulcerative colitis,0.392,0.5978,0.0,0.0,0.941,0.0,0.0,0.0
+STAT3,ENSG00000168610,Psoriasis,MONDO_0005083,psoriasis,0.2251,0.3215,0.0,0.0,0.931,0.0979,0.0,0.0
+STAT3,ENSG00000168610,Psoriatic arthritis,MONDO_0011849,psoriatic arthritis,0.0533,0.0,0.0,0.0,0.4387,0.0,0.0,0.0
+STAT3,ENSG00000168610,Ankylosing spondylitis,MONDO_0005306,ankylosing spondylitis,0.2,0.3215,0.0,0.0,0.1504,0.0,0.0,0.0
+STAT3,ENSG00000168610,Hidradenitis suppurativa,MONDO_0006559,Hidradenitis suppurativa,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+STAT3,ENSG00000168610,MSMD (mycobacterial susceptibility),Orphanet_748,MSMD (mycobacterial susceptibility),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+STAT3,ENSG00000168610,Tuberculosis,MONDO_0018076,tuberculosis,0.1069,0.0,0.0,0.0,0.8796,0.0,0.0,0.0
+IL17A,ENSG00000112115,Crohn's disease,MONDO_0005011,Crohn disease,0.1001,0.0,0.0,0.1368,0.5029,0.1261,0.0,0.0
+IL17A,ENSG00000112115,Ulcerative colitis,MONDO_0005101,ulcerative colitis,0.1167,0.0,0.0,0.0,0.9153,0.1783,0.0,0.0
+IL17A,ENSG00000112115,Psoriasis,MONDO_0005083,psoriasis,0.6345,0.0,0.0,0.984,0.9897,0.4606,0.0,0.0
+IL17A,ENSG00000112115,Psoriatic arthritis,MONDO_0011849,psoriatic arthritis,0.621,0.0,0.0,0.9735,0.9585,0.0,0.0,0.0
+IL17A,ENSG00000112115,Ankylosing spondylitis,MONDO_0005306,ankylosing spondylitis,0.5993,0.0,0.0,0.9633,0.4497,0.0,0.0,0.0
+IL17A,ENSG00000112115,Hidradenitis suppurativa,MONDO_0006559,hidradenitis suppurativa,0.4302,0.0,0.0,0.6689,0.774,0.0,0.0,0.0
+IL17A,ENSG00000112115,MSMD (mycobacterial susceptibility),Orphanet_748,MSMD (mycobacterial susceptibility),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+IL17A,ENSG00000112115,Tuberculosis,MONDO_0018076,tuberculosis,0.1187,0.0,0.0,0.0,0.9766,0.0,0.0,0.0
+TNFSF15,ENSG00000181634,Crohn's disease,MONDO_0005011,Crohn disease,0.5607,0.9113,0.0,0.0,0.2129,0.0164,0.0,0.0
+TNFSF15,ENSG00000181634,Ulcerative colitis,MONDO_0005101,ulcerative colitis,0.5393,0.8644,0.0,0.0,0.4367,0.0384,0.0,0.0
+TNFSF15,ENSG00000181634,Psoriasis,MONDO_0005083,psoriasis,0.4757,0.7624,0.0,0.0,0.3954,0.0096,0.0,0.0
+TNFSF15,ENSG00000181634,Psoriatic arthritis,MONDO_0011849,psoriatic arthritis,0.0168,0.0,0.0,0.0,0.1381,0.0,0.0,0.0
+TNFSF15,ENSG00000181634,Ankylosing spondylitis,MONDO_0005306,ankylosing spondylitis,0.4317,0.7074,0.0,0.0,0.0525,0.0,0.0,0.0
+TNFSF15,ENSG00000181634,Hidradenitis suppurativa,MONDO_0006559,Hidradenitis suppurativa,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TNFSF15,ENSG00000181634,MSMD (mycobacterial susceptibility),Orphanet_748,MSMD (mycobacterial susceptibility),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TNFSF15,ENSG00000181634,Tuberculosis,MONDO_0018076,tuberculosis,0.0066,0.0,0.0,0.0,0.0274,0.0477,0.0,0.0

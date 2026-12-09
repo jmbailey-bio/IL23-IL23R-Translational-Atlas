@@ -1015,7 +1015,7 @@ All analysis scripts, tracked empirical CSV tables, live PubMed XML reference re
     # Write crisp repository README.md
     readme = f"""# IL23-IL23R-Translational-Atlas
 
-[![Verified Reproducible](https://github.com/jmbailey-bio/IL23-IL23R-Translational-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/IL23-IL23R-Translational-Atlas/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/IL23-IL23R-Translational-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/IL23-IL23R-Translational-Atlas/actions/workflows/verify.yml)
 [![DOI](https://zenodo.org/badge/DOI/{ZENODO_DOI}.svg)](https://doi.org/{ZENODO_DOI})
 
 **{TITLE}**

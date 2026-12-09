@@ -1,5 +1,7 @@
 # IL23-IL23R-Translational-Atlas
 
+Passed internal AI review (2026-12-07).
+
 [![Verified Reproducible](https://github.com/jmbailey-bio/IL23-IL23R-Translational-Atlas/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/IL23-IL23R-Translational-Atlas/actions/workflows/verify.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24947204.svg)](https://doi.org/10.5281/zenodo.24947204)
 
